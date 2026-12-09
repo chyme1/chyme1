@@ -9,7 +9,7 @@
  ╚═════╝╚═╝  ╚═╝   ╚═╝   ╚═╝     ╚═╝╚══════╝
 </pre>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=00FF41&center=true&vCenter=true&width=780&lines=chyme%40github%3A%7E%24+whoami;python+developer+%C2%B7+network+forensics;%3E+breaking+packets%2C+building+things." alt="chyme@github:~$ whoami" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=00FF41&center=true&vCenter=true&width=780&lines=chyme%40github%3A%7E%24+whoami;python+developer+%C2%B7+hardware+tinkering;%3E+writing+code%2C+building+things." alt="chyme@github:~$ whoami" /></a>
 
 <p>
   <a href="https://github.com/chyme1"><img src="https://img.shields.io/badge/github-%40chyme1-0d1117?style=for-the-badge&logo=github&logoColor=00FF41" alt="github" /></a>
@@ -23,16 +23,16 @@
 
 ## `$ whoami`
 
-**chyme** — python developer · network forensics · hardware tinkering.
+**chyme** — python developer · hardware tinkering.
 
-i write python tools, break down packets, and build small projects with arduino and esp boards.
+i write python tools and build small projects with arduino and esp boards.
 i like clean code and low-level experimenting.
 
 ```bash
 $ cat ~/focus.txt
-  python tooling     · network forensics
+  python tooling     · automation scripts
   arduino / esp32    · c / c++ embedded
-  wireshark · scapy  · linux · git
+  linux · git        · bash
 ```
 
 <br>
@@ -45,9 +45,9 @@ $ cat ~/focus.txt
   ├────────────────────────────────────────┤
   │  os        : linux                     │
   │  lang      : python                    │
-  │  focus     : network forensics         │
+  │  focus     : python · embedded         │
   │  hardware  : arduino · esp32           │
-  │  tools     : wireshark · scapy         │
+  │  tools     : git · github              │
   │  shell     : bash / zsh                │
   │  editor    : vim · vscode              │
   └────────────────────────────────────────┘
@@ -67,8 +67,8 @@ a user-friendly, powerful text-to-speech (tts) converter — built with accessib
 ### ▸ in the lab
 - python automation scripts
 - arduino sensor modules
-- network forensics utilities
 - esp32 wifi experiments
+- microcontroller tinkering
 
 <br>
 
@@ -89,7 +89,7 @@ a user-friendly, powerful text-to-speech (tts) converter — built with accessib
 
 <br>
 
-## `$ ping socials`
+## `$ cat ~/socials.txt`
 
 <div align="center">
   <a href="https://github.com/chyme1"><img src="https://img.shields.io/badge/-github-0d1117?style=for-the-badge&logo=github&logoColor=00FF41" alt="github" /></a>
