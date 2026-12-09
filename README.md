@@ -9,12 +9,21 @@
  ╚═════╝╚═╝  ╚═╝   ╚═╝   ╚═╝     ╚═╝╚══════╝
 </pre>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=00FF41&center=true&vCenter=true&width=780&lines=chyme%40github%3A%7E%24+whoami;python+developer+%C2%B7+hardware+tinkering;%3E+writing+code%2C+building+things." alt="chyme@github:~$ whoami" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=00FF41&center=true&vCenter=true&width=780&lines=chyme%40github%3A%7E%24+whoami;python+developer+%C2%B7+embedded+hardware;%3E+building+tools%2C+tinkering+with+boards." alt="chyme@github:~$ whoami" /></a>
 
 <p>
   <a href="https://github.com/chyme1"><img src="https://img.shields.io/badge/github-%40chyme1-0d1117?style=for-the-badge&logo=github&logoColor=00FF41" alt="github" /></a>
   <a href="https://x.com/pixelton_pi"><img src="https://img.shields.io/badge/%40pixelton__pi-0d1117?style=for-the-badge&logo=x&logoColor=00FF41" alt="x" /></a>
   <img src="https://komarev.com/ghpvc/?username=chyme1&style=for-the-badge&color=00FF41&label=visitors" alt="visitors" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="python" />
+  <img src="https://img.shields.io/badge/arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="arduino" />
+  <img src="https://img.shields.io/badge/c%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="c++" />
+  <img src="https://img.shields.io/badge/linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="linux" />
+  <img src="https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="git" />
+  <img src="https://img.shields.io/badge/bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="bash" />
 </p>
 
 </div>
@@ -23,10 +32,10 @@
 
 ## `$ whoami`
 
-**chyme** — python developer · hardware tinkering.
+**chyme** — python developer · embedded hardware hobbyist.
 
-i write python tools and build small projects with arduino and esp boards.
-i like clean code and low-level experimenting.
+I build Python tooling and small hardware projects with Arduino and ESP32.
+I care about clean, readable code, reproducible setups, and understanding how things work at a low level.
 
 ```bash
 $ cat ~/focus.txt
@@ -72,6 +81,14 @@ a user-friendly, powerful text-to-speech (tts) converter — built with accessib
 
 <br>
 
+## `$ tail -f ~/now.log`
+
+- writing python automation utilities
+- tinkering with arduino and esp32 boards
+- deepening embedded c / c++ skills
+
+<br>
+
 ## `$ git stats`
 
 <div align="center">
@@ -95,6 +112,8 @@ a user-friendly, powerful text-to-speech (tts) converter — built with accessib
   <a href="https://github.com/chyme1"><img src="https://img.shields.io/badge/-github-0d1117?style=for-the-badge&logo=github&logoColor=00FF41" alt="github" /></a>
   <a href="https://x.com/pixelton_pi"><img src="https://img.shields.io/badge/-x%2Ftwitter-0d1117?style=for-the-badge&logo=x&logoColor=00FF41" alt="x" /></a>
 </div>
+
+<sub>open to collaboration and interesting problems — reach me on github or x.</sub>
 
 ---
 
